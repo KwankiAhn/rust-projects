@@ -1,0 +1,5 @@
+# Rust build artifacts (root and all sub-projects)
+target/
+
+# macOS Finder metadata
+.DS_Store
